@@ -1,1 +1,2 @@
-Welcome to the ElectronicObserver wiki!
+こちらを見てくださいです。。。
+https://github.com/yosxpeee/ElectronicObserver/wiki
